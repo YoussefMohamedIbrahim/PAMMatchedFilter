@@ -28,6 +28,7 @@ codegen/
 
 # Cache files
 *.slxc
+*.slx.bak
 
 # Cloud based storage dotfile
 .MATLABDriveTag
@@ -38,3 +39,7 @@ codegen/
 # SimBiology backup files
 *.sbproj.backup
 *.sbproj.bak
+
+# Output
+*.pdf
+*.csv
